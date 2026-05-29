@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.conda/
+venv/
+env/
+*.env
+
+# Node / frontend
+node_modules/
+toolbox/node_modules/
+toolbox-frontend/node_modules/
+dist/
+build/
+toolbox/dist/
+toolbox-frontend/dist/
+
+# Local data, models, and generated artifacts
+data/
+datasets/
+projects/
+pretrained/
+runs/
+outputs/
+runtime/
+MvSDKLog/
+*.pt
+*.onnx
+*.engine
+*.weights
+capture_clear_*.jpg
+
+# Logs and databases
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Archives / packaging
+*.zip
+*.rar
+*.7z
+*.spec
